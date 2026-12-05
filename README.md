@@ -44,13 +44,10 @@ Estou construindo minha base com Python e ferramentas que fazem parte do dia a d
 
 <div align="center">
 
-<a href="https://github.com/LucasxsDev/Python-First-Steps">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=LucasxsDev&repo=Python-First-Steps&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=ffffff" alt="Python-First-Steps" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/LucasxsDev/curso-python-poo-guanabara">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=LucasxsDev&repo=curso-python-poo-guanabara&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=ffffff" alt="Curso Python POO - Guanabara" />
-</a>
+| Projeto | Descrição | Tecnologias |
+|---------|-----------|-------------|
+| [Python-First-Steps](https://github.com/LucasxsDev/Python-First-Steps) | Primeiros passos e exercícios em Python | Python |
+| [curso-python-poo-guanabara](https://github.com/LucasxsDev/curso-python-poo-guanabara) | Desafios resolvidos do curso Python 3 - Mundo 4 (POO), do Gustavo Guanabara | Python, rich |
 
 </div>
 
@@ -59,11 +56,6 @@ Estou construindo minha base com Python e ferramentas que fazem parte do dia a d
 ## ▍ Estatísticas
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=LucasxsDev&show_icons=true&hide_border=false&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=ffffff" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasxsDev&layout=compact&bg_color=000000&title_color=ffffff&text_color=cccccc&border_color=ffffff" alt="Top Languages" />
-
-<br><br>
 
 <img src="https://streak-stats.demolab.com?user=LucasxsDev&background=000000&border=FFFFFF&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=CCCCCC&dates=888888" alt="GitHub Streak" />
 
